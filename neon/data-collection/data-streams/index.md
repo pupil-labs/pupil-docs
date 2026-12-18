@@ -1,7 +1,7 @@
 # Data Streams
 
 The Neon module contains a number of sensors providing different types of data
-(see also [Technical Overview](/hardware/module-technical-overview/)). Data is available in real-time (e.g. via the [real-time API](/real-time-api/)), and post-hoc through either [Pupil Cloud](/pupil-cloud/) or [Neon Player](/neon-player/).
+(see also [Technical Overview](/hardware/module-technical-overview/)). Data is available in real-time (e.g. via the [Real-Time API](/real-time-api/)), and post-hoc through either [Pupil Cloud](/pupil-cloud/) or [Neon Player](/neon-player/).
 
 Below you can find a description of all data streams. All data is fully accessible and can be downloaded in convenient formats.
 
@@ -16,7 +16,7 @@ An IR LED is located just above each camera, which guarantees good illumination 
 
 The front-facing scene camera is located in the center of the Neon Module. It records video at 30 Hz and 1600x1200 px resolution with a field of view of 103°x77°.
 
-The scene camera can be operated with automatic or manual exposure. In situations with challenging lighting conditions, e.g. when recording a screen, optimizing the exposure manually can improve the quality of the scene video.
+The scene camera can be operated with [automatic or manual exposure](/data-collection/scene-camera-exposure/). In situations with challenging lighting conditions, e.g. when recording a screen, optimizing the exposure manually can improve the quality of the scene video.
 
 ## Gaze
 
@@ -24,8 +24,8 @@ Gaze data is output in pixel space of the scene camera image. The origin is in t
 
 ![Gaze](./gaze.webp)
 
-The achieved _real-time_ framerate can vary based on the Companion device used and environmental conditions. On the OnePlus 10, Motorola Edge 40 Pro, and Samsung Galaxy S25 the full 200 Hz can generally be achieved outside of especially hot environments.
-On the OnePlus 8, the framerate typically drops to ~120 Hz within a few minutes of starting a recording. Other apps running simultaneously on the phone may decrease the framerate.
+The achieved _real-time_ framerate can vary based on the Companion device used and environmental conditions. On the Samsung Galaxy S25 and the Poco F8 Pro, the full 200 Hz can generally be achieved outside of especially hot environments.
+On older Companion devices, the framerate typically drops within a few minutes of starting a recording. Other apps running simultaneously on the phone may decrease the framerate.
 
 After a recording is uploaded to Pupil Cloud, gaze data is automatically re-computed at the full 200 Hz framerate if required, and can be downloaded from there.
 
@@ -41,7 +41,7 @@ Fixations and saccades are calculated automatically and are included in the reco
 
 We detect saccades based on the fixation results, considering the gaps between fixations to be saccades. Note, that this assumption is only true in the absence of smooth pursuit eye movements. Additionally, the fixation detector does not compensate for blinks, which can cause a break in a fixation and thus introduce a false saccade.
 
-The downloads for gaze mapping enrichments ([Reference Image Mapper](/pupil-cloud/enrichments/reference-image-mapper/#export-format), [Marker Mapper](/pupil-cloud/enrichments/marker-mapper/#export-format)) also include mapped fixations, i.e. fixations in reference image or surface coordinates respectively.
+The downloads for gaze mapping enrichments ([Reference Image Mapper](/pupil-cloud/enrichments/reference-image-mapper/#export-format), [Marker Mapper](/pupil-cloud/enrichments/marker-mapper/#export-format), [Auto Image Mapper](https://docs.pupil-labs.com/neon/pupil-cloud/enrichments/auto-image-mapper/), and [Manual Mappeer](https://docs.pupil-labs.com/neon/pupil-cloud/enrichments/manual-mapper/)) also include mapped fixations, i.e. fixations in reference image or surface coordinates.
 
 ::: info Real-Time Fixation Detection
 The fixation detector runs on the device in real-time (if enabled, and if the data rate in the App is set to 200 Hz). Fixations and saccades are also computed during post-processing in Pupil Cloud.
@@ -71,7 +71,7 @@ comprise of eyelid opening angles for the upper and lower eyelids relative to th
 ![Eye openness visualisation](./eye_openness.webp)
 
 ::: warning A Note on Real-Time Processing
-Enabling real-time estimation of 3D eye poses, pupil diameter and eye openness on older Companion Devices (OnePlus 8, 8T, 10 Pro) can affect the sampling rates of other sensors due to the greater computational resources required for these tasks. We recommend keeping it off or lowering the sample rate and obtaining the data from Pupil Cloud unless real-time processing is necessary.
+Enabling real-time estimation of 3D eye poses, pupil diameter and eye openness on older Companion Devices (OnePlus 8, 8T, 10 Pro, and Moto 40 Edge Pro) can affect the sampling rates due to the greater computational resources required for these tasks. When using those devices, we recommend keeping it off or lowering the sample rate and obtaining the data from Pupil Cloud, unless real-time processing is necessary.
 
 If 200 Hz real-time data is essential, consider upgrading to a newer [Companion Device model](/hardware/compatible-devices/).
 :::
@@ -81,13 +81,13 @@ If 200 Hz real-time data is essential, consider upgrading to a newer [Companion 
 During blinks the eye is briefly covered by the eyelids, which serves the purpose of spreading tears across the cornea.
 The blink rate and blink duration are also correlated with cognitive processes, which makes them interesting physiological signals.
 
-The blink detection is derived from the eye openness signal, if eye state is disabled on the device this stream will only be available in Cloud. You can find an algorithm description [here](https://docs.google.com/document/d/1xtF9KrsfkDFOCTAXhyX2qewwQhQlZtHfdxL7JeVOVNg/export?format=pdf).
+The blink detection is derived from the eye openness signal. If eye state is disabled in the app settings, this stream will only be available in Cloud. You can find an algorithm description [here](https://docs.google.com/document/d/1xtF9KrsfkDFOCTAXhyX2qewwQhQlZtHfdxL7JeVOVNg/export?format=pdf).
 
 ## Audio
 
 Stereo microphones are integrated into the Neon module. Recorded audio is part of the resulting scene video.
 
-Audio recording is disabled in the Neon Companion app by default and can be enabled in Companion App main page.
+Audio recording is disabled in the Neon Companion app by default and can be enabled in the Companion App main page.
 
 ## Movement (IMU Data)
 
@@ -108,7 +108,7 @@ When relating data from the IMU to things visible in the scene camera, it may be
 When exporting recordings from Pupil Cloud or Neon Player the IMU's orientation in Euler angles (i.e. pitch, yaw, and roll) are also available:
 
 - Pitch is defined as a rotation around the world x-axis with a value range of -90° to +90°. Wearing Neon upright and looking parallel to the horizon roughly corresponds to 0° pitch. Backward tilt is positive, forward is negative.
-- Yaw is a rotation around the world z-axis with a value range of -180° to +180°. With a calibrated IMU, a yaw of 0° indicates alignment with magnetic north. Leftward turn is positive, rightward is negative.
-- Roll is a rotations around the world y-axis with a value range of -180° to +180°. Wearing Neon upright with a neutral head pose roughly corresponds to a roll of 0°. Rightward tilt is positive, leftward is negative.
+- Yaw is a rotation around the world z-axis with a value range of -180° to +180°. With a [calibrated IMU](/data-collection/calibrating-the-imu/), a yaw of 0° indicates alignment with magnetic north. Leftward turn is positive, rightward is negative.
+- Roll is a rotation around the world y-axis with a value range of -180° to +180°. Wearing Neon upright with a neutral head pose roughly corresponds to a roll of 0°. Rightward tilt is positive, leftward is negative.
 
 ![IMU Pitch, Yaw, Roll](./imu-pitch-yaw-roll-black.webp)
