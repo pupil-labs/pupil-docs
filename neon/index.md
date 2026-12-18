@@ -35,6 +35,6 @@ cards:
     details: Are you a developer? Learn how to process Neon recordings, and find an overview about available APIs and open-source libraries!
     link: { text: View, href: "/neon/developer/" }
   - title: Chat
-    details: Come chat with us on Discord! Do you have an issues or questions? Just wanna say hi? Join the chat and drop us a message!
+    details: Come chat with us on Discord! Do you have an issue or question? Just wanna say hi? Join the chat and drop us a message!
     link: { text: View, href: "https://pupil-labs.com/chat", target: "_blank" }
 ---
