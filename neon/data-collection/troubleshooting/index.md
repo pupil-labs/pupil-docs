@@ -8,8 +8,8 @@ The vibrations and the blinking LED try to grab the wearer's attention to notify
 
 Potential problems include:
 
-- Low battery on the Companion Device.
-- Low storage space remaining on the Companion Device.
+- Low battery on the Companion device.
+- Low storage space remaining on the Companion device.
 - Unstable connection between Neon and the Companion device during a recording.
 
 ## I Accidentally Updated My Companion Device to an Incompatible Android Version!
