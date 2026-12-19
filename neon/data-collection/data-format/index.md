@@ -1,14 +1,14 @@
 # Recording Format
 
-The page describes the data format when downloading Neon recordings from Pupil Cloud in the "Timeseries Data" and "Timeseries Data + Scene Video" formats. In this format the Data from the Neon Companion is augmented by adding gaze and eye state estimates whenever they had not been computed in realtime. Futhermore fixations and blink data as well as some IMU transformations are computed.
+This page describes the data format when downloading Neon recordings from Pupil Cloud in the "Timeseries Data" and "Timeseries Data + Scene Video" formats. Neon Player also exports data in the same format. When this format is downloaded from Pupil Cloud, it is augmented by adding gaze, fixation, and eye state estimates whenever they had not been computed in realtime. Futhermore, some IMU transformations are computed.
 
-When downloading Native Recording Data from the Cloud or directly [extracting it via USB from the companion device](/data-collection/transfer-recordings-via-usb/), you can use the [pl-neon-recording](https://github.com/pupil-labs/pl-neon-recording) python library to read and access the data or load it onto [Neon Player](/neon-player/). This data format will contain all video data as well as all data that has been computed in realtime on the companion device.
+When downloading Native Recording Data from Pupil Cloud or directly [extracting it via USB from the Companion device](/data-collection/transfer-recordings-via-usb/), you can use our [pl-neon-recording](https://github.com/pupil-labs/pl-neon-recording) Python library to read and access the data. It can also be loaded into [Neon Player](/neon-player/). This data format will contain all video data, as well as all data that has been computed in real-time on the Companion device.
 
 ## Recording Folders
 
-The export contains one folder per recording following this naming scheme:
+The Pupil Cloud export contains one folder per recording, following this naming scheme:
 `<recording name>-<start of recording ID>`
-The files included in every folder are described in the following.
+The files included in every folder are described in the following tables.
 
 ## info.json
 
@@ -55,7 +55,7 @@ This file contains the camera intrinsics of the used scene camera. The values ar
 
 ## world_timestamps.csv
 
-This file contains the timestamps of every world video frame.
+This file contains the timestamps of every scene camera video frame.
 
 | Field              | Description                                                    |
 | ------------------ | -------------------------------------------------------------- |
@@ -65,7 +65,7 @@ This file contains the timestamps of every world video frame.
 
 ## events.csv
 
-This file contains [event](/data-collection/events/) data for all recordings. It contains both event annotations from Pupil Cloud and real-time recording events.
+This file contains [Event](/data-collection/events/) data for all recordings. It contains both events from Pupil Cloud and real-time recording events.
 
 | Field              | Description                                               |
 | ------------------ | --------------------------------------------------------- |
@@ -76,7 +76,7 @@ This file contains [event](/data-collection/events/) data for all recordings. It
 
 ## gaze.csv
 
-This file contains [gaze](/data-collection/data-streams/#gaze) data in world camera coordinates.
+This file contains [Gaze](/data-collection/data-streams/#gaze) data in scene camera coordinates.
 
 | Field                   | Description                                                                                                                                                                            |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -93,7 +93,7 @@ This file contains [gaze](/data-collection/data-streams/#gaze) data in world cam
 
 ## fixations.csv
 
-This file contains [fixations](/data-collection/data-streams/#fixations-saccades) detected in the gaze data stream.
+This file contains [Fixations](/data-collection/data-streams/#fixations-saccades) detected in the gaze data stream.
 The corresponding gaze samples that belong to each fixation can be determined from the `gaze.csv` file using the `fixation id` field.
 
 | Field                              | Description                                                                                                                                                                    |
@@ -111,7 +111,7 @@ The corresponding gaze samples that belong to each fixation can be determined fr
 
 ## saccades.csv
 
-This file contains [saccades](/data-collection/data-streams/#fixations-saccades) detected by the fixation detector.
+This file contains [Saccades](/data-collection/data-streams/#fixations-saccades) detected by the fixation detector.
 
 | Field                              | Description                                                                                             |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -143,7 +143,7 @@ This file contains [3D eye poses](/data-collection/data-streams/#_3d-eye-poses),
 
 ## blinks.csv
 
-This file contains [blinks](/data-collection/data-streams/#blinks) detected in the eye video.
+This file contains [Blinks](/data-collection/data-streams/#blinks) detected in the eye video.
 The corresponding gaze samples that belong to each blink can be determined from the `gaze.csv` file using the `blink id` field.
 
 | Field                              | Description                                                                    |
