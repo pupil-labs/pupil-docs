@@ -18,9 +18,9 @@ You can modify the speed also by pressing <kbd>Shift</kbd> + <kbd>.</kbd> to inc
 
 <Youtube src="-igWmBCiGGA"/>
 
-You can customize gaze visualization (circle or crosshair) with adjustable size, color, width, and transparency. You can also adjust colors for fixation and scanpath visualization, enable or disable fixation history and fixation numbers for flexible analysis.
+You can customize gaze visualization (circle or crosshair) with adjustable size, color, width, and transparency. You can also adjust colors for fixation and scanpath visualization, enable or disable fixation history and enable/disable fixation numbers for flexible analysis.
 
-Eye video can be enabled or disabled, positioned, and scaled. Customized settings are applied for the user across the application.
+The eye video can be enabled or disabled, positioned, and scaled. Customized settings are applied for the user across the application.
 
 # Timeline
 
@@ -28,7 +28,7 @@ Eye video can be enabled or disabled, positioned, and scaled. Customized setting
 
 <Youtube src="Sv2a8Wn2lrM"/>
 
-There are data tracks for each recording: gaze, fixation, blinks, eyelid aperture, pupil diameter, audio, and events. Hover on each track to see: graph values, blink and fixation ID and duration, and event name and times.
+There are data tracks for each recording: gaze, fixation, blinks, eyelid aperture, pupil diameter, audio, and events. Hover over each track to see: graph values, blink and fixation ID and duration, and event name and time.
 
 You can customize how data tracks are displayed across the app in Settings → Data Tracks.
 
@@ -36,5 +36,5 @@ You can customize how data tracks are displayed across the app in Settings → D
 
 ::: tip
 Press <kbd>S</kbd> to seek to the next fixation, Press <kbd>A</kbd> to return to the previous fixation.
-See all keyboard shortcuts using Cmd+D / Ctrl+D
+See all keyboard shortcuts using Cmd+D / Ctrl+D or by clicking the keyboard icon in the top right of Pupil Cloud.
 :::
