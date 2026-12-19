@@ -21,7 +21,7 @@ You will see all fixations and their durations visualized in the timeline below.
 
 ![Manual Mapper image two](./image_2_mapper.png)
 
-::: tip TIP Move between fixations
+::: tip Move between fixations
 Use <kbd>Shift+A</kbd> to move to the **previous unmapped** fixation, and <kbd>Shift+S</kbd> to move to the **next unmapped** fixation.<br>
 Use <kbd>A</kbd> and <kbd>S</kbd> to move across all fixations.
 :::
@@ -33,7 +33,7 @@ Use <kbd>A</kbd> and <kbd>S</kbd> to move across all fixations.
 This file contains fixation events detected in the gaze data stream and mapped to the reference image.
 
 | Field                              | Description                                                                                                                                                                       |
-| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **section id**                     | Unique identifier of the corresponding section.                                                                                                                                   |
 | **recording id**                   | Unique identifier of the recording this sample belongs to.                                                                                                                        |
 | **fixation id**                    | Identifier of fixation within the section. The id corresponds to the fixation id of the raw unmapped data.                                                                        |
@@ -48,4 +48,4 @@ The enrichment is calculated based on sections defined by a start and end event.
 
 ### AOI Metrics
 
-If AOIs are defined for the enrichment, the download would also contain the AOI metrics in `.csv` format, as reported in the [AOI Metrics](../../areas-of-interest/index.md#exporting-aoi-metrics).
+If AOIs are defined for the enrichment, the download will also contain the AOI metrics in CSV format, as reported in [AOI Metrics](../../areas-of-interest/index.md#exporting-aoi-metrics).
