@@ -11,12 +11,12 @@ It allows you to add missing fixations and adjust the locations of mapped fixati
 - **Correct:** After the Enrichment has completed, open it and validate the mapping results. If you need to make corrections, click `Edit` next to Mapping Correction to start the interface.
   - Initially, all fixations are in their default mapped state; i.e., the result of the Enrichment’s automatic mapping process.
   - You can `Skip to next` or `previous` fixation with the corresponding buttons. Similarly, you can click on the Recording Timeline to navigate fixations.
-  - You can click on the Reference Image to fill in missing fixations or adjust mapped fixations, and then `Accept` them. You can also use the `D` keyboard shortcut.
+  - You can click on the Reference Image to fill in missing fixations or adjust mapped fixations, and then `Accept` them. You can also use the `D` keyboard shortcut to accept.
   - If a fixation does not fall on the Reference Image, then click outside of the image.
   - You can `Revert` any accepted fixations with the corresponding button or the `R` keyboard shortcut.
   - Click `Done` once you are finished.
 
-You will see the total number of accepted & corrected fixations in the Mapping Correction panel. It shows the fixation 
+You will see the total number of accepted & corrected fixations in the Mapping Correction panel. It shows the fixation
 currently being mapped, and you can enter a number to jump to a specific fixation.
 
 ![Mapping correction image one](./image_1_correction.png)
