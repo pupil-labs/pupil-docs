@@ -2,7 +2,7 @@
 
 ### On the Companion App
 
-You can find the serial number of your Neon module directly in the Companion app. While Neon is connected, tap the Info icon in the center of the screen. The serial number will be displayed there. Please refer to the screenshot below for guidance.
+You can find the serial number of your Neon module directly in the Companion app. While Neon is connected, tap the Info icon in the top center of the screen. The serial number will be displayed there. Please refer to the screenshot below for guidance.
 
 ![Companion App Serial Number Location](./serial_neon_companion.webp)
 
