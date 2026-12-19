@@ -95,4 +95,4 @@ The reference image that was used for defining the enrichment. The file is named
 
 ### AOI Metrics
 
-If AOIs are defined for the enrichment, the download would also contain the AOI metrics in CSV format, as reported in [AOI Metrics](../../areas-of-interest/index.md#exporting-aoi-metrics).
+If AOIs are defined for the enrichment, the download will also contain the AOI metrics in CSV format, as reported in [AOI Metrics](../../areas-of-interest/index.md#exporting-aoi-metrics).
