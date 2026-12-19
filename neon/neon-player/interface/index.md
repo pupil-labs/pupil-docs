@@ -2,9 +2,9 @@
 
 ![Neon Player Callout](./np-callout.webp)
 
-Neon Player's interface consists of three main sections, that are resizable and can be un-docked to separate windows:
+Neon Player's interface consists of three main sections that are resizable and can be un-docked to separate windows:
 
-- **Video Player**: The main area of the interface displays the world video with any overlay from activated plugins (gaze, fixations, eye overlay, surfaces and more). You can control the playback of the video using the controls in [Playback & Timeline](../playback-timeline/).
+- **Video Player**: The main area of the interface displays the scene camera video with any overlay from activated plugins (gaze, fixations, eye overlay, surfaces and more). You can control the playback of the video using the controls in [Playback & Timeline](../playback-timeline/).
 
 - **Playback & Timeline**: By default, this is located below the video player and contains the export window, events, and other tracks added by plugins. The playhead is synchronized with the video player, allowing you to scrub through the recording and see corresponding events and data visualizations.
 
