@@ -8,8 +8,8 @@ Neon Player is written in `Python 3.12`. At its core, Neon Player is built on to
 
 ## Plugin API
 
-Plugins are managed within the application's main process which communicates with plugins via callbacks (see below). These are defined in the root [`Plugin` class](https://github.com/pupil-labs/neon-player/blob/master/pupil_src/shared_modules/plugin.py).
-In order to create a new plugin, one has to inherit from this class and overwrite them as desired.
+Plugins are managed within the application's main process, which communicates with plugins via callbacks (see below). These are defined in the root [`Plugin` class](https://github.com/pupil-labs/neon-player/blob/master/pupil_src/shared_modules/plugin.py).
+In order to create a new plugin, one has to inherit from this class and overwrite methods/attrs as desired.
 
 ```py
 from pupil_labs.neon_player import Plugin
