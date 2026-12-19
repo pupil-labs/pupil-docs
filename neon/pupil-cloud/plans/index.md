@@ -2,16 +2,16 @@
 
 Pupil Cloud offers different plans to fit your needs:
 
-- **Free Plan:** Lets you explore Pupil Cloud and run small-scale studies with two hours of active analysis
+- **Free Plan:** Lets you explore Pupil Cloud and run small-scale studies with a sliding two hour active analysis window.
 - **Unlimited Analysis Plan:** Built for comprehensive research, this plan unlocks unlimited active analysis and supports multiple devices for labs, universities, and enterprise projects.
+
+Active analysis refers to the duration of recordings that can be processed through Pupil Cloud’s analysis and visualization
+pipelines.
 
 You can purchase or configure your plan through the [Pupil Labs website](https://pupil-labs.com/products/cloud/pricing).
 
 Plans are registered to a single user account and can be configured to support one or
 multiple eye tracking devices. You can also enhance your plan with optional features, like Anonymization.
-
-Active analysis refers to the duration of recordings that can be processed through Pupil Cloud’s analysis and visualization
-pipelines.
 
 ## Activate Your Plan and Features
 
@@ -59,17 +59,17 @@ If you have purchased the Anonymization feature, you can you create a new worksp
 
 ## Sharing Your Plan's Benefits
 
-An Unlimited Analysis Plan is tied to both the Pupil Cloud account it was registered with **and** the device(s) you linked it to. 
-This means that recordings created on a linked device and uploaded to a [workspace](../workspaces/) **created/owned** by that account will automatically 
+An Unlimited Analysis Plan is tied to both the Pupil Cloud account it was registered with **and** the device(s) you linked it to.
+This means that recordings created on a linked device and uploaded to a [workspace](../workspaces/) **created/owned** by that account will automatically
 receive the benefits of the plan, regardless of who uploads them.
 
-If you want to collaborate with other accounts, it can help to view the account that registers the plan as a **manager account**. 
-This **manager account** is responsible for registering the plan, linking devices, and if you want other accounts to benefit, 
+If you want to collaborate with other accounts, it can help to view the account that registers the plan as a **manager account**.
+This **manager account** is responsible for registering the plan, linking devices, and if you want other accounts to benefit,
 creating [workspaces](../workspaces/) and inviting collaborators to them.
 
-Invited users can view, edit, enrich, and download recordings according to their assigned roles. When they upload recordings 
-from a linked device into one of these workspaces, they also benefit from the plan. This setup allows your team to share the 
-features of your Unlimited Analysis Plan (and privacy features, where applicable) without requiring additional plans, 
+Invited users can view, edit, enrich, and download recordings according to their assigned roles. When they upload recordings
+from a linked device into one of these workspaces, they also benefit from the plan. This setup allows your team to share the
+features of your Unlimited Analysis Plan (and privacy features, where applicable) without requiring additional plans,
 and while keeping your data organized in dedicated workspaces with specific [access permissions](../workspaces/#access-control).
 
 ::: tip
@@ -78,4 +78,4 @@ Registered the plan on the wrong account? Need to transfer a workspace from a te
 
 ### Device Access
 
-Upon inviting other users to your workspace, they can keep using their credentials to log into the [Companion App](../../data-collection/ecosystem-overview/#neon-companion-app), they simply need to select the appropiate workspace before making the recording.
+Upon inviting other users to your workspace, they can keep using their credentials to log into the [Companion App](../../data-collection/ecosystem-overview/#neon-companion-app). They simply need to select the appropiate workspace before making the recording.
