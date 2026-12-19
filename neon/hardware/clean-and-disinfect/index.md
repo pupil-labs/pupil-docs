@@ -1,6 +1,6 @@
 # Cleaning & Disinfecting
 
-Neon contains cameras and other sensitive electronic components, so be careful when cleaning. The eye cameras, world camera and USB connection points are especially sensitive to liquid.
+Neon contains cameras and other sensitive electronic components, so be careful when cleaning. The eye cameras, scene camera and USB connection points are especially sensitive to liquid.
 
 ::: danger
 Do **not** rinse or wet-clean Neon as this may damage the electronics.
