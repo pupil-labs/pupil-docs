@@ -8,7 +8,7 @@ The Neon Companion app has built-in support for LSL, streaming Neon’s real-tim
 
 LSL streaming can be initiated in the Companion App by enabling the "Stream over LSL" setting.
 
-When enabled, data will be streamed over the LSL network, and subsequently, to any connected LSL inlet (such as the LSL LabRecorder App, or another third-party system with inlet functionality) which is listening. Like the [Real-Time API](https://docs.pupil-labs.com/neon/real-time-api/), the Companion App does not need to be actively recording to stream eye-tracking data (e.g., gaze, pupil diameter, eye state) or Events over LSL. However, simultaneous recording and streaming is fully supported.
+When enabled, data will be streamed over the LSL network, and subsequently, to any connected LSL inlet (such as the LSL LabRecorder App, or another third-party system with inlet functionality) which is listening. Like the [Real-time API](https://docs.pupil-labs.com/neon/real-time-api/), the Companion App does not need to be actively recording to stream eye-tracking data (e.g., gaze, pupil diameter, 3D eye pose) or Events over LSL. However, simultaneous recording and streaming is fully supported.
 
 Note that you'll need to ensure the Neon Companion app is connected to the same network as the other devices streaming via LSL.
 
@@ -38,10 +38,10 @@ The gaze and eye-state stream follows the recommendations of the [xdf Gaze Meta 
 
 The event stream contains the name of each generated event as a string.
 
-::: tip 
-When sending events via the real-time API or the Monitor App, Neon assigns the event timestamp based on the time of arrival by default. This timestamp can be then published in the Neon Events LSL stream.
+::: tip
+When sending events via the Real-time API or the Monitor App, Neon assigns the event timestamp based on the time of arrival by default, but when using LSL, this timestamp will be corrected and published to the Neon Events LSL stream, following LSL's recommendations & convention of automatically synchronizing all data streamed to it.
 
-If you are synchronizing Neon with external systems (e.g., EEG or stimulus software), we recommend using the API's manual clock offset correction to improve temporal alignment between clocks. See details [here](https://pupil-labs.github.io/pl-realtime-api/dev/methods/simple/remote-control/#with-manual-clock-offset-correction).
+However, if you are also synchronizing Neon with external systems that do not support LSL, then we recommend also using the API's manual clock offset correction to improve temporal alignment between clocks. See details [here](https://pupil-labs.github.io/pl-realtime-api/dev/methods/simple/remote-control/#with-manual-clock-offset-correction).
 :::
 
 ## Connection problems?
