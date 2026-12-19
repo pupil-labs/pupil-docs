@@ -11,5 +11,5 @@ The absolute orientation with respect to north (Yaw) requires a lock on the weak
 An uncalibrated IMU has no negative effect on Neon gaze estimation!
 
 ::: tip
-**Note:** As an optional step, you can use our [real-time IMU visualization script](https://github.com/pupil-labs/plimu) along with a compass to assess the accuracy of your calibration.
+**Note:** As an optional step, you can use our [Real-time IMU visualization script](https://github.com/pupil-labs/plimu) along with a compass to assess the accuracy of your calibration.
 :::
