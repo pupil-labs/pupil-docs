@@ -50,7 +50,7 @@ This file contains the camera intrinsics of the used scene camera. The values ar
 |-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **camera_matrix** | The camera matrix of the scene camera.                                                                                                                                                                                                           |
 | **dist_coefs**    | The distortion coefficients of the scene camera. The order of the values is `(k1, k2, p1, p2, k3, k4, k5, k6)` following [OpenCV's distortion model](https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html#ga3207604e4b1a1758aa66acb6ed5aa65d). |
-| **serial_number** | Serial number of Neon module used for the recording. This number is encoded in the DataMatrix on the back of the Neon module.                                                                                                                    |
+| **serial_number** | Serial number of Neon module used for the recording. This number is encoded in the Data Matrix on the back of the Neon module.                                                                                                                    |
 | **version**       | The version of the intrinsics data format.                                                                                                                                                                                                       |
 
 ## world_timestamps.csv
