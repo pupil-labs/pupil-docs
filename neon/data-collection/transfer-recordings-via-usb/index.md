@@ -4,19 +4,19 @@
 The recommended way for transferring recordings off of the phone is to upload them to [Pupil Cloud](/pupil-cloud/). For some use-cases, however, this may not be possible and users may want to transfer the recordings via USB.
 :::
 
-To transfer recordings directly to a computer you first need to export the recordings to the Android filesystem. Then you need to access the filesystem to copy the data over to your computer.
+To transfer recordings directly to a computer, you first need to export the recordings to the Android filesystem. Then you need to access the filesystem to copy the data over to your computer.
 
-Recordings downloaded directly from the phone will be in a raw binary format.
+Recordings downloaded directly from the phone will be in a raw, but open, binary format.
 
 #### Export from Neon Companion App
 
 1. Open the recordings view in the Neon Companion app
-2. Select desired recording/s
+2. Select desired recording(s)
 3. Export:
    - For single recordings, the export button is found by clicking on the 3 vertical dots to
      the right of the cloud symbol
    - For multiple recordings, click the download symbol at the bottom of the screen
-4. The app via show you a dialog indicating to which folder the recordings will be exported too. Confirm this by clicking `Yes`.
+4. The app will show you a dialog indicating to which folder the recordings will be exported too. Confirm this by clicking `Yes`.
 
 #### Transfer Exported Recordings to a Computer
 
@@ -24,7 +24,7 @@ Recordings downloaded directly from the phone will be in a raw binary format.
 2. Slide down from the top of the device's home-screen and click on 'Android System - USB charging this device'
 3. Click on 'Tap for more options'
 4. Select 'Transfer Files'
-5. Open File Browser on your PC and access the Internal shared storage of your OnePlus device
+5. Open the File Browser on your PC and access the Internal shared storage of your device
 6. Locate the export folder on the phone. Usually, it is in `Documents/Neon Export`.
 7. Copy the recordings to your computer.
 
@@ -44,8 +44,8 @@ On **macOS**, you can use <a href="https://www.android.com/filetransfer/" alt="A
 Recordings transferred locally will only contain data streams generated in real-time. For example, Fixations & Saccades,
 and Eye State measurements (3D Eye Poses, Pupil Diameters etc.) can be enabled/disabled in the Neon Companion app settings.
 
-The real-time gaze rate will also be preserved. On the OnePlus 8, the framerate of real-time gaze can drop to **~120 Hz**. 
-On the One Plus 10/Moto Edge 40 Pro/Samsung Galaxy S25 the framerate is ~200 Hz unless manually reduced in the settings. 
+The real-time gaze rate will also be preserved. On the OnePlus 8, the framerate of real-time gaze can drop to **~120 Hz**.
+On the Samsung Galaxy S25 and Poco F8 Pro, the framerate is ~200 Hz unless manually reduced in the settings.
 
 Recordings uploaded to Pupil Cloud are always densified to 200 Hz and will have all real-time data streams computed regardless
 of the settings in the Neon Companion app.
