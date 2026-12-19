@@ -2,7 +2,7 @@
 
 For some applications, it is critical to accurately synchronize your Neon with another clock. That could be from a second Neon device, an external sensor, or a computer you use for stimulus presentation.
 
-Neon provides UTC timestamps for all the data it generates, which makes it easy to sync the data to anything. Those timestamps are generated using the clock of the Companion device. However, digital clocks can suffer from drift, meaning that they sometimes run slightly too fast or slow. Over time, this error accumulates and can lead to errors when comparing two clocks.
+Neon provides UTC timestamps for all the data it generates, which makes it easy to sync the data to anything. Those timestamps are generated using the high-precision, monotonic clock of the Companion device. However, digital clocks can suffer from drift, meaning that they sometimes run slightly too fast or slow. Over time, this error accumulates and can lead to errors when comparing two clocks.
 
 Therefore digital clocks regularly readjust themselves by syncing to a master clock over the internet every other day or so. Two freshly synced clocks should usually have <10 ms of an offset, sometimes even \<3 ms. From there, the offset increases at different rates, depending on Operating System and other factors, with Linux (e.g., Ubuntu) exhibiting the most stable timing and the least drift. After 24 hours, the drift can reach about 700ms to 1 second.
 
@@ -22,7 +22,7 @@ This sequence of disabling the automatic time setting, manually adjusting by an 
 Then, on your computer, do the following:
 
 - Go to your Operating System's `Date & Time` settings
-- Disable automatic time setting, and change the time by one hour forwards or backwards.
+- Disable the automatic time setting, and change the time by one hour forwards or backwards.
 - Wait 5 seconds, then re-enable automatic time setting
 - If you are using MacOS, then as a last step, you need to open a terminal and run `sudo sntp -sS time.apple.com`
 
@@ -44,7 +44,7 @@ Then, follow the remaining steps for Android above.
 
 While an error of `<10 ms` is sufficient for most applications, some require even better synchronization. To achieve this, you can estimate the offset between the clock used by Neon and the external clock down to single millisecond accuracy.
 
-This can be done using the `TimeOffsetEstimator` of the [real-time API](/real-time-api/). Using the following code, you can estimate the offset between the Neon clock and the clock of the host executing the code.
+This can be done using the `TimeOffsetEstimator` of the [Real-time API](/real-time-api/). Using the following code, you can estimate the offset between the Neon clock and the clock of the host executing the code.
 ::: tip
 **Dependency**: `pip install "pupil-labs-realtime-api>=1.1.0"`
 :::
@@ -77,5 +77,5 @@ companion_app_time = external_clock_time - offset
 ```
 
 ::: tip
-**Note:** In very busy wifi networks, the transfer speeds might fluctuate wildly and potentially impact the clock offset measurement. In such cases it would be helpful to connect the phone to the network via [Ethernet](/hardware/using-a-usb-hub/) instead.
+**Note:** In very busy WiFi networks, the transfer speeds might fluctuate wildly and potentially impact the clock offset measurement. In such cases it would be helpful to connect the phone to the network via [Ethernet](/hardware/using-a-usb-hub/) instead.
 :::
