@@ -17,7 +17,7 @@ You can use these images as a template for printing markers:
 
   </a>
   <a download="apriltags_tag36h11_24-47.jpg" href="/neon/pupil-cloud/enrichments/marker-mapper/apriltags_tag36h11_24-47.jpg" title="AprilTags 0-23">
-    
+
   ![Apriltags 24 - 47](./apriltags_tag36h11_24-47.jpg)
 
   </a>
@@ -61,18 +61,18 @@ The mapper may return values outside of the surface, which yields values smaller
   <source src="./mm_imageupload.mp4" type="video/mp4">
 </video>
 
-You can select the image to be used in Marker Mapper visualizations. You can either pick a frame from a scene video, or you can upload a dedicated image that contains the surface. Images should contain the selected markers, and will be cropped according to the surface definition. The selected image will be used in the side-by-side view and as the background for AOI and heat map visualizations.
+You can select the image to be used in Marker Mapper visualizations. You can either pick a frame from the scene video, or you can upload a dedicated image that contains the surface. Images should contain the selected markers and will be cropped according to the surface definition. The selected image will be used in the side-by-side view and as the background for AOI and heat map visualizations.
 
 ## Validate the Mapping
 
-After the enrichment is successfully run, the recording timeline contains visualizations that indicate when surface was localized, and when gaze was on the surface. You can also check how much of each recording is localized (in percentage) in the recording drop-down selector.
+After the enrichment is successfully run, the recording timeline contains visualizations that indicate when the surface was localized, and when gaze was on the surface. You can also check how much of each recording is localized (in percentage) in the recording drop-down selector.
 
 <video width="100%" controls>
   <source src="./mm_enrichment_viz.mp4" type="video/mp4">
 </video>
 
 ::: tip
-If you find that any fixations or unmapped or mis-mapped, then make use of [the Mapping Correction tool](/pupil-cloud/enrichments/mapping-correction/)!
+If you find that any fixations are unmapped or mis-mapped, then make use of [the Mapping Correction tool](/pupil-cloud/enrichments/mapping-correction/)!
 :::
 
 ## Export Format
@@ -82,22 +82,22 @@ If you find that any fixations or unmapped or mis-mapped, then make use of [the 
 This file contains all the mapped gaze data from all sections. The coordinate system is explained [here](/pupil-cloud/enrichments/marker-mapper/#surface-coordinates).
 
 | Field                                       | Description                                                                                                                                      |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+|---------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | **section id**                              | Unique identifier of the corresponding section.                                                                                                  |
 | **recording id**                            | Unique identifier of the recording this sample belongs to.                                                                                       |
 | **timestamp [ns]**                          | UTC timestamp in nanoseconds of the sample. Equal to the timestamp of the original gaze sample before mapping.                                   |
 | **gaze detected on surface**                | Boolean indicating whether the gaze point was inside or outside of the surface.                                                                  |
 | **gaze position on surface x [normalized]** | Float value representing the x-coordinate of the mapped gaze point in surface coordinates. If the surface was not localized this value is empty. |
-| **gaze position on surface y [normalized]** | Same as gaze position on surface x [normalized] but for y-coordinate.                                                                            |
+| **gaze position on surface y [normalized]** | Same as "gaze position on surface x [normalized]" but for y-coordinate.                                                                          |
 | **fixation id**                             | If this gaze sample belongs to a fixation event, this is the corresponding id of the fixation. Otherwise, this field is empty.                   |
-| **blink id**                                | If this gaze samples belongs to a blink event, this is the corresponding id of the blink. Otherwise this field is empty.                         |
+| **blink id**                                | If this gaze samples belongs to a blink event, this is the corresponding id of the blink. Otherwise, this field is empty.                        |
 
 ### fixations.csv
 
 This file contains fixation events detected in the gaze data stream and mapped to the surface.
 
 | Field                              | Description                                                                                                                                                    |
-| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **section id**                     | Unique identifier of the corresponding section.                                                                                                                |
 | **recording id**                   | Unique identifier of the recording this sample belongs to.                                                                                                     |
 | **fixation id**                    | Identifier of fixation within the section. The id corresponds to the fixation id of the raw unmapped data.                                                     |
@@ -113,7 +113,7 @@ This file contains fixation events detected in the gaze data stream and mapped t
 This file contains the surface locations in the scene images for all sections.
 
 | Field                   | Description                                                                                                                                                                          |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **section id**          | Unique identifier of the corresponding section.                                                                                                                                      |
 | **timestamp&nbsp;[ns]** | UTC timestamp in nanoseconds of the sample. Equal to the timestamp of the scene camera frame the marker detection was executed on.                                                   |
 | **detected markers**    | A list of the markers detected in the corresponding scene camera frame. Markers are represented by their ID and the list is separated by `;`. Added in version 2 of this enrichment. |
@@ -128,4 +128,4 @@ The enrichment is calculated based on sections defined by a start and end event.
 
 ### AOI Metrics
 
-If AOIs are defined for the enrichment, the download would also contain the AOI metrics in `.csv` format, as reported in the [AOI Metrics](../../areas-of-interest/index.md#exporting-aoi-metrics).
+If AOIs are defined for the enrichment, the download will also contain the AOI metrics in CSV format, as reported in [AOI Metrics](../../areas-of-interest/index.md#exporting-aoi-metrics).
