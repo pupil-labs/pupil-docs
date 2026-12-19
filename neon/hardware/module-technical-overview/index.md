@@ -12,7 +12,7 @@ The Neon module is a small powerhouse of sensors! It connects to the Companion d
 
 - **Scene Camera**: A front-facing scene camera is located at the center of the module capturing [scene video](/data-collection/data-streams/#scene-video). A **microphone** is integrated into the module to capture [audio](/data-collection/data-streams/#audio). Capturing audio is optional and settable in the Neon Companion app settings.
 
-- **IMU**: A 9-degrees-of-freedom IMU is integrated into the module. It captures the [inertia](/data-collection/data-streams/#movement-imu-data) of the glasses, including translational acceleration, rotational speed, magnetic orientation, pitch, yaw, and roll.
+- **IMU**: A 9-degrees-of-freedom IMU is integrated into the module. It captures the [inertia](/data-collection/data-streams/#movement-imu-data) of the glasses, including translational acceleration, rotational speed, and magnetic orientation; i.e., pitch, yaw, and roll.
 
 - **Data and Power Interface**: A USB connector is located at the front of the module. Through this connector, the module connects to a "nest" which is typically located in a glasses-like frame. Attached to the nest is a USB-C cable that connects to the Companion device.
 
