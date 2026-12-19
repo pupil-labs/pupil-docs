@@ -5,5 +5,5 @@ For some wearers, you may find a constant offset in their gaze estimates. To com
 <Youtube src="bQvTVmjhfJg" />
 
 ::: info
-Offset correction has to be performed only once per wearer. The offset value is saved in the wearer profile.
+Offset correction has to be performed only once per wearer. The offset value is saved in the Wearer Profile.
 :::
