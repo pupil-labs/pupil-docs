@@ -29,15 +29,15 @@ Neon Player uses the following XDF stream metadata:
 
 1. **Load the XDF Stream Plugin:** Open your recording in Neon Player and navigate to the Plugins section in the right-hand panel. Click `Add/Remove` and enable `XDF Stream`.
 2. **Select an XDF File:** In the `XDF Stream` panel, select an `.xdf` file using the `File Path (.xdf)` field.
-    
+
     Neon Player loads the streams contained in the file and separates them into marker streams and data streams based on their `channel_format` metadata.
-    
+
 3. **Select a Data Stream:** Choose the numeric stream to visualize and export using the `Data Stream` selector.
 4. **Select a Marker Stream:** Choose the marker stream containing the synchronization event using the `Marker Stream` selector.
 5. **Select a Sync Event:** Choose an event that appears in both the XDF marker stream and the Neon recording using the `Sync Event` selector.
-    
+
     Neon Player uses the first occurrence of this event in each source to calculate the time offset between the XDF data and the Neon recording.
-    
+
 6. **Review the Alignment:** Once the streams are aligned, the XDF data and markers are displayed on the Neon Player timeline. Scrub through the recording to verify that the imported data appears at the expected times.
 
 ### Channel Selection
@@ -77,11 +77,11 @@ The plugin creates the following file:
 The CSV file contains the aligned samples from the selected XDF data stream.
 
 
-| Field                                       | Description                                                                                                                                      |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **recording id**                          | Identifier of the Neon recording.                                   |
-| **timestamp [ns]**                          | Sample timestamp converted to the Neon clock, in nanoseconds.                                   |
-| **<channel_name>**                | Value of the corresponding XDF channel. One column is included for every channel in the selected data stream.                    |                                                                        
+| Field              | Description                                                                                                   |
+|--------------------|---------------------------------------------------------------------------------------------------------------|
+| **recording id**   | Identifier of the Neon recording.                                                                             |
+| **timestamp [ns]** | Sample timestamp converted to the Neon clock, in nanoseconds.                                                 |
+| **<channel_name>** | Value of the corresponding XDF channel. One column is included for every channel in the selected data stream. |
 
 The export contains all channels from the selected data stream, regardless of the current channel selection in the timeline. The optional bandpass filter is not applied to exported data.
 
