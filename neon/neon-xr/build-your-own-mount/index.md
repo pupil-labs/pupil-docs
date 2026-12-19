@@ -18,7 +18,7 @@ To help you get started, we provide CAD models of the Neon module and Bare Metal
 For Neon to work correctly, your mount needs to fulfill the following criteria:
 
 1. The Neon Module does not move in relation to the headset
-2. The Neon Module sits correctly above the wearers nose, similar to how it would sit when using the "Just act natural" frame.
+2. The Neon Module sits correctly above the wearer's nose, similar to how it would sit when using the "Just act natural" frame.
 
 ## Calibrating the Mount
 
@@ -26,7 +26,7 @@ After building your mount, you need to calibrate it inside of the headset. This 
 
 The calibration process is contained in one of the scenes of the [MRTK3 template project](/neon-xr/MRTK3-template-project/). You can find it in the `Scenes` folder and it is called `PL_Calibration`. You can start it by following the steps in the [Usage section](../MRTK3-template-project/index.md#usage) of the MRTK3 Template Project documentation.
 
-In this scene, the wearer is presented with a set of gaze targets distributed over their field of view. The wearer must gaze at each target in turn and perform a pinch-gesture to confirm that they are looking at a target. After each pinch-gesture, the target that was gazed upon should disapear. Once all targets have been gazed upon, the calibration process is complete and can be saved to the configuration file.
+In this scene, the wearer is presented with a set of gaze targets distributed over their field of view. The wearer must gaze at each target in turn and perform a pinch-gesture to confirm that they are looking at a target. After each pinch-gesture, the target that was gazed upon should disapear and the next one is presented. Once all targets have been gazed upon, the calibration process is complete and can be saved to the configuration file.
 
 Below is an image showing a successful mount calibration. Note that you will not have the same exact values and some deviation from mount to mount is to be expected.
 
@@ -41,7 +41,7 @@ When you click `Save`, the mount calibration values are witten to the configurat
 It has a `sensorCalibration.offset` field that contains the results:
 
 | Field      | Description                                                            |
-| ---------- | ---------------------------------------------------------------------- |
+|------------|------------------------------------------------------------------------|
 | `position` | The position of the Neon Module relative to the origin of the headset. |
 | `rotation` | The rotation of the Neon Module relative to the origin of the headset. |
 
