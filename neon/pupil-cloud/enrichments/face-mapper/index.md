@@ -25,10 +25,10 @@ After the enrichment is successfully run, the recording timeline contains visual
 This file contains all the individual face detections.
 
 | Field                                 | Description                                                                                                                                                                                                          |
-| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **section id**                        | Unique identifier of the corresponding section.                                                                                                                                                                      |
 | **recording id**                      | Unique identifier of the recording this sample belongs to.                                                                                                                                                           |
-| **timestamp [ns]**                    | UTC timestamp in nanoseconds of the corresponding world camera frame timestamp. If multiple faces have been detected in the same scene video frame, each face is reported in a separate row with the same timestamp. |
+| **timestamp [ns]**                    | UTC timestamp in nanoseconds of the corresponding scene camera frame timestamp. If multiple faces have been detected in the same scene video frame, each face is reported in a separate row with the same timestamp. |
 | **p1 x [px]**                         | x-coordinate of the starting point of the bounding box rectangle.                                                                                                                                                    |
 | **p1 y [px]**                         | y-coordinate of the starting point of the bounding box rectangle.                                                                                                                                                    |
 | **p2 x [px]**                         | x-coordinate of the ending point of the bounding box rectangle.                                                                                                                                                      |
@@ -49,7 +49,7 @@ This file contains all the individual face detections.
 This file indicates which gaze samples are on faces (within the bounding box of detected faces).
 
 | Field                   | Description                                                                                          |
-| ----------------------- | ---------------------------------------------------------------------------------------------------- |
+|-------------------------|------------------------------------------------------------------------------------------------------|
 | **section id**          | Unique identifier of the corresponding section.                                                      |
 | **recording id**        | Unique identifier of the recording this sample belongs to.                                           |
 | **timestamp&nbsp;[ns]** | UTC timestamp in nanoseconds of the sample. Equal to the timestamp of the corresponding gaze sample. |
@@ -60,7 +60,7 @@ This file indicates which gaze samples are on faces (within the bounding box of 
 This file indicates which fixations are on faces (within the bounding box of detected faces).
 
 | Field                              | Description                                                                       |
-| ---------------------------------- | --------------------------------------------------------------------------------- |
+|------------------------------------|-----------------------------------------------------------------------------------|
 | **section id**                     | Unique identifier of the corresponding section.                                   |
 | **recording id**                   | Unique identifier of the recording this sample belongs to.                        |
 | **fixation id**                    | Identifier of the fixation. The counter starts at the beginning of the recording. |
