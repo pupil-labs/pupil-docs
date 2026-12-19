@@ -99,7 +99,7 @@ iohub_config = {
     }
 }
 
-win = visual.Window(fullscr=True, units='height', checkTiming=False, color='black')
+win = visual.Window(fullscr=True, units='height', color='black')
 io = launchHubServer(window=win, **iohub_config)
 eyetracker = io.devices.tracker
 
@@ -148,6 +148,7 @@ while getTime() - start_time < 30:
 
 # Stop recording
 eyetracker.setRecordingState(False)
+eyetracker.send_event('exp-end')
 
 win.close()
 io.quit()
