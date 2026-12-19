@@ -3,7 +3,7 @@
 The [scene camera’s](/data-collection/data-streams/#scene-video) exposure can be adjusted to improve image quality in different lighting conditions. There are four modes:
 
 - **Manual:** This mode lets you set the exposure time manually.
-- **Automatic**: `Highlights`, `Balanced`, and `Shadows` automatically adjust exposure according to the surrounding lighting.
+- **Automatic**: `Highlights`, `Balanced`, and `Shadows` automatically adjust exposure according to the scene camera image.
 
 ::: tip
 The mode you choose should depend on the lighting conditions in your environment. The images below provide some examples and important considerations.
@@ -14,7 +14,7 @@ The mode you choose should depend on the lighting conditions in your environment
 From the home screen of the Neon Companion app, tap the [Scene and Eye Camera preview](/data-collection/first-recording/#_4-open-the-live-preview), and then select `Balanced` to reveal all four modes.
 
 ::: tip
-Looking for how to set camera controls programmatically through the API? Have a look [here](https://pupil-labs.github.io/pl-realtime-api/dev/methods/simple/streaming/scene-camera/#camera-controls).
+Looking for how to set camera controls programmatically through the Real-time API? Have a look [here](https://pupil-labs.github.io/pl-realtime-api/dev/methods/simple/streaming/scene-camera/#camera-controls).
 :::
 
 ## Manual Exposure Mode
@@ -37,5 +37,5 @@ Exposure duration is inversely related to camera frame rate. Exposure values abo
 ![This mode optimizes the exposure to capture darker areas in the environment, while potentially overexposing bright areas.](Shadow.webp)
 
 ::: tip
-If your setup requires a specialized camera to handle challenging lighting conditions, this [Alpha Lab article](https://docs.pupil-labs.com/alpha-lab/egocentric-video-mapper/) shows you how you can add a third-party egocentric camera. 
+If your setup requires a specialized camera to handle challenging lighting conditions, this [Alpha Lab article](https://docs.pupil-labs.com/alpha-lab/egocentric-video-mapper/) shows you how you can add a third-party egocentric camera.
 :::
