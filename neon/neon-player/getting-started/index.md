@@ -51,7 +51,7 @@ Here is an example workflow:
 
 - **Launch Neon Player:** Start **Neon Player** and load your recording.
 - **Add required plugins:** In the **Plugins** section of the Sidebar, click `Add/Remove` to add any plugin of your choice. Whilst several plugins are activated by default, you must manually add the `Eyestate` plugin if you require pupil size, for example.
-- **Playback:** Press the play button or `space` bar on your keyboard to view the video with visualization overlay. You can also drag the playhead in the seek bar to scrub through the dataset.
+- **Playback:** Press the play button or `Spacebar` on your keyboard to view the video with visualization overlay. You can also drag the playhead in the seek bar to scrub through the dataset.
 - **Set trim marks:** Drag the rounded handles at the beginning and end of the `Export window` to set trim marks. This defines start and end frames for the exporter and for other active plugins.
 - **Export video & raw data:** From the `Export All` view, click the export symbol, and select a location to create the export folder.
 - **Review data:** You can now view the exported data in CSV format within the newly created directory.
