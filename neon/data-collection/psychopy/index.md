@@ -36,16 +36,16 @@ The standard "Eyetracker Record" and "Region of Interest" components work with N
 
 Three new Builder components will be available in the components list under the Eyetracking section.
 
-- April Tag Markers: for screen-based work, you will need to render AprilTag markers on your display. These components make it easy to do so. We recommend at least four markers, but more markers will improve gaze mapping.
+- **April Tag Markers**: for screen-based work, you will need to render AprilTag markers on your display. These components make it easy to do so. We recommend at least four markers, but more markers will improve gaze mapping.
 
   - **April Tag Frame**: this component is recommended for most users. Using it in your Builder experiment will display an array of AprilTag markers around the edge of the screen. You can configure the number of markers to display along the horizontal and vertical edges of the screen, the size and contrast of the markers, and (optionally) the marker IDs. A minimum of four markers (2 horizontally by 2 vertically) is recommended, but more markers will provide more robust detection and accurate mapping. Marker IDs are automatically chosen but can be manually specified if needed.
     ![AprilTag Frame](./apriltag-frame.png)
 
   - **April Tag**: this component will add a single AprilTag marker to your display. It is intended for use when the April Tag Frame component cannot be used (e.g., you need to display stimuli on the edges of the display where the April Tag Frame component would place markers in the way). Using this component will give you control over the size and position of each marker. You will need to ensure that a unique marker ID is assigned to each AprilTag marker.
 
-- **Neon Event**: use this component to send a timestamped event annotation to the Neon Recording. You can mark the start and end of an experiment, the start and end of a trial, the timing of a stimulus presentation, etc. A timestamp can be manually specified or, if set to `0`, automatically assigned when the component start is triggered.
+- **Neon Event**: use this component to send a timestamped Event to Neon. You can mark the start and end of an experiment, the start and end of a trial, the timing of a stimulus presentation, etc. A timestamp can be manually specified or, if set to `0`, automatically assigned when the component start is triggered. If you have set `0`, then the Event will have [clock-offset correction](/data-collection/time-synchronization/#improving-synchronization-further) applied automatically.
 
-  Events can only be saved to an active recording. You can use PsychoPy's standard "Eyetracking Record" component to start/stop a recording or manually start a recording from the Companion App.
+  Events can only be saved to an active recording. You can use PsychoPy's standard "Eyetracking Record" component to start/stop a recording or manually start a recording from the Companion app.
 
 ### Data Format
 
@@ -53,10 +53,10 @@ Three new Builder components will be available in the components list under the 
 
 For [eye state data](https://docs.pupil-labs.com/neon/data-collection/data-streams/#_3d-eye-states) in `BinocularEyeSampleEvent` records:
 
-- `[left|right]_gaze_[x|y|z]` will be the optical axis vectors
-- `[left|right]_eye_cam_[x|y|z]` will be eye positions
-- `[left|right]_pupil_measure1` will be pupil diameters in mm
-- `[left|right]_pupil_measure1_type` will be `77`
+- `[left|right]_gaze_[x|y|z]` will be the optical axis vectors,
+- `[left|right]_eye_cam_[x|y|z]` will be eye positions,
+- `[left|right]_pupil_measure1` will be pupil diameters in mm,
+- `[left|right]_pupil_measure1_type` will be `77`.
 
 **Time-related Fields**
 
@@ -72,7 +72,7 @@ Check out our simple but complete [gaze contingent demo designed in PsychoPy Bui
 
 ## Coder
 
-The PsychoPy team doesn't recommend using Coder for eyetracking experiments and suggests that users employ Builder instead. Of course, Builder doesn't suit all needs, so please keep in mind that the [Realtime Python API](https://docs.pupil-labs.com/neon/real-time-api/) is fully usable within PsychoPy, as is the [real-time screen gaze package](https://github.com/pupil-labs/real-time-screen-gaze). Some users may find these APIs easier to work with than PsychoPy's common eyetracker interface, but using the Realtime API directly won't provide gaze to PsychoPy's data logging or eyetracking components (e.g., areas-of-interest). If you need gaze data fully integrated with PsychoPy's software stack and need to use Coder, then it will be necessary to configure ioHub, add AprilTag markers to the screen, and register the screen surface with the eyetracker. The example below shows how to collect and visualize real-time gaze position and pupil diameter in PsychoPy Coder.
+The PsychoPy team doesn't recommend using Coder for eyetracking experiments and suggests that users employ Builder instead. Of course, Builder doesn't suit all needs, so please keep in mind that the [Real-time Python API](https://docs.pupil-labs.com/neon/real-time-api/) is fully usable within PsychoPy, as is the [real-time-screen-gaze package](https://github.com/pupil-labs/real-time-screen-gaze). Some users may find these APIs easier to work with than PsychoPy's common eyetracker interface, but using the Real-time API directly won't provide gaze to PsychoPy's data logging or eyetracking components (e.g., regions-of-interest). If you need gaze data fully integrated with PsychoPy's software stack and need to use Coder, then it will be necessary to configure ioHub, add AprilTag markers to the screen, and register the screen surface with the eyetracker. The example below shows how to collect and visualize real-time gaze position and pupil diameter in PsychoPy Coder.
 
 ### Example Coder Experiment
 
