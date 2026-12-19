@@ -2,7 +2,7 @@
 
 The [Mixed Reality Toolkit 3 (MRTK3)](https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk3-overview/) is a collection of scripts and components that make it easy to build XR applications for a variety of platforms. We provide a template project for the MRTK3 with Neon XR already integrated to kickstart your development.
 
-The template contains several demo scenes that showcase how to use Neon XR with MRTK3, including e.g. the following scenes demonstrating gaze-based interaction:
+The template contains several demo scenes that showcase how to use Neon XR with MRTK3, including the following scenes demonstrating gaze-based interaction:
 
 <Youtube src="2e8kRTn3NJI" />
 
@@ -38,7 +38,7 @@ See [the official Quest 3 documentation](https://developers.meta.com/horizon/doc
 
 ## Building the Project
 
-To get started use our [fork of the MRTK repository](https://github.com/pupil-labs/MixedRealityToolkit-Unity), which contains the template project.
+To get started, use our [fork of the MRTK repository](https://github.com/pupil-labs/MixedRealityToolkit-Unity), which contains the template project.
 
 Clone the repository using e.g. this command:
 
@@ -46,9 +46,9 @@ Clone the repository using e.g. this command:
 git clone git@github.com:pupil-labs/MixedRealityToolkit-Unity.git
 ```
 
-Currently, the best supported development environment is Unity 2021.3.21f1 on Windows.
+Currently, the best supported development environment for MRTK3 based projects is Unity 2021.3.21f1 on Windows.
 
-Depending on your target platform the required setup may differ slightly as some platforms require e.g. specific SDKs. Here we provide instructions for the Pico 4 and Quest 3.
+Depending on your target platform the required setup may differ slightly as some platforms require specific SDKs. Here we provide instructions for the Pico 4 and Quest 3.
 
 ### Pico 4
 
@@ -73,7 +73,7 @@ Follow these steps to setup the template project for the Pico 4 headset:
 
 The following settings are required to build the project for the Pico 4 headset:
 
-1. Click `Edit->Project Settings`.
+1. Click `Edit -> Project Settings`.
 1. In the `XR Plug-in Management` section, set `Plug-in Providers` to `PICO`. No other options should be selected.
 1. Set your App ID in `PXR_SDK -> Platform Settings`.
 
