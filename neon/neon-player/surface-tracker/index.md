@@ -55,7 +55,7 @@ Once you're satisfied with the surface tracking and visualization, you can click
 This file contains all the mapped gaze data from all sections.
 
 | Field                                       | Description                                                                                                                                      |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+|---------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | **timestamp [ns]**                          | UTC timestamp in nanoseconds of the sample. Equal to the timestamp of the original gaze sample before mapping.                                   |
 | **gaze detected on surface**                | Boolean indicating whether the gaze point was inside or outside of the surface.                                                                  |
 | **gaze position on surface x [normalized]** | Float value representing the x-coordinate of the mapped gaze point in surface coordinates. If the surface was not localized this value is empty. |
@@ -66,7 +66,7 @@ This file contains all the mapped gaze data from all sections.
 This file contains fixation events detected in the gaze data stream and mapped to the surface.
 
 | Field                              | Description                                                                                                                                                    |
-| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **fixation id**                    | Identifier of fixation within the section. The id corresponds to the fixation id of the raw unmapped data.                                                     |
 | **start&nbsp;timestamp&nbsp;[ns]** | UTC timestamp in nanoseconds of the start of the fixation.                                                                                                     |
 | **end&nbsp;timestamp&nbsp;[ns]**   | UTC timestamp in nanoseconds of the end of the fixation.                                                                                                       |
