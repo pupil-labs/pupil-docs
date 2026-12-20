@@ -18,12 +18,12 @@ From there, you will enter the AOI editing view and you are ready to start drawi
 
 AOIs can be associated with one or more labels. Labels provide a flexible way to classify AOIs and enable aggregation of gaze metrics across multiple AOI instances and across one or more enrichments within a project.
 
-Right click the label to quickly access the label menu. Multi select AOIs with `shift` or `ctrl` (`cmd` for MacOS) and assign labels to multiple AOIs at once.
+Right click the label to quickly access the label menu. Multi-select AOIs with `shift` or `ctrl` (`cmd` for MacOS) and assign labels to multiple AOIs at once.
 
 Labels exist in the Project scope. To manage Labels, right click an AOI and select ‘Manage Labels’ in the menu.
 
 ::: tip
-Would you like to automatically segment your areas of interest? Check out our [Alpha-Lab tutorial](https://docs.pupil-labs.com/alpha-lab/gaze-metrics-in-aois/).
+Would you like to automatically segment your areas of interest? Check out our [Alpha Lab tutorial](https://docs.pupil-labs.com/alpha-lab/gaze-metrics-in-aois/).
 :::
 
 ## Exporting AOI Metrics
@@ -35,7 +35,7 @@ Through the **`Downloads`** tab, you can download the AOI-related files as part 
 This file contains fixation events mapped on each area of interest.
 
 | Field                                | Description                                                                                      |
-| ------------------------------------ | ------------------------------------------------------------------------------------------------ |
+|--------------------------------------|--------------------------------------------------------------------------------------------------|
 | **label id**                         | Unique identifier of the corresponding AOI label.                                                |
 | **aoi label**                        | Label of the corresponding AOI.                                                                  |
 | **section id**                       | Unique identifier of the corresponding section.                                                  |
@@ -48,7 +48,7 @@ This file contains fixation events mapped on each area of interest.
 This file contains standard fixation metrics on AOIs.
 
 | Field                                               | Description                                                                                                              |
-| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+|-----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
 | **label id**                                        | Unique identifier of the corresponding AOI label.                                                                        |
 | **recording id**                                    | Unique identifier of the recording this sample belongs to.                                                               |
 | **recording name**                                  | Name of the recording this sample belongs to.                                                                            |
