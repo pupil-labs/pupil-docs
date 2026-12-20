@@ -155,7 +155,7 @@ Sometimes an object will occlude the feature/object of interest. The reference i
 
 If you need to remove the falsely mapped data points, there are a few workarounds.
 
-1. Use Events and Sections to trim out false positive sections.
+1. Use [Events and Sections](/pupil-cloud/enrichments/#enrichment-sections) to trim out false positive sections.
 2. Use the [Mapping Correction tool](/pupil-cloud/enrichments/mapping-correction/) to remove them.
 3. Manually remove the affected data points in the reference image mapper export, by finding the timestamp and deleting the row in the CSV export.
 
