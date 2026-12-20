@@ -13,15 +13,15 @@ A heatmap of gaze data mapped onto the reference image can be generated, and map
 As described in the setup video, you will need two things in addition to your eye tracking recording(s) to produce a Reference Image Mapper enrichment:
 
 1. A reference image
-2. A scanning video of the object/feature(s) taken with the scene camera. The selected scanning recording will be automatically assigned the label `Scanning Recording`. This label appears in recording lists across an entire project, making it easier to spot, exclude, or manage scanning recordings in long lists.
+2. A scanning recording of the object/feature(s) taken with the scene camera. The selected scanning recording will be automatically assigned the label `Scanning Recording`. This label appears in recording lists across an entire project, making it easier to spot, exclude, or manage scanning recordings in long lists.
 
 :::tip
 **Reference Image**<br/>
-Only the scanning recording needs to be taken with the glasses. The reference image can be taken with any camera. It can be also be a scanned image.
+Only the scanning recording needs to be taken with Neon. The reference image can be taken with any camera. It can be also be a scanned image.
 <br/>
 <br/>
 <b>Duration</b><br/>
-The **3 min** duration limit only applies to the scanning recording, the rest of your videos can be as long as you like. <br/>But to avoid long processing times and get the best results, we recommend spliting the recordings into relevant parts where you expect the image to be mapped. <br/>
+The **3 min** duration limit only applies to the scanning recording, the rest of your recordings can be as long as you like. <br/>But to avoid long processing times and get the best results, we recommend spliting the recordings into relevant parts where you expect the image to be mapped. <br/>
 :::
 
 In this guide, we will show you how the Reference Image Mapper can be used in a few different situations. This should help you get set up using the enrichment in your own testing environment!
@@ -65,7 +65,7 @@ Let's take a look at what the Reference Image and Scanning Recording look like t
       <Youtube src="4MB5o4W_XJo"/>
     </div>
     <div class="my-2">
-      The scanning recording, in this case, is about 45 s long – note that the angles and distances cover what a player might see when dribbling towards the basket or taking a shot
+      The scanning recording, in this case, is about 45 s long – note that the angles and distances cover what a player might see when dribbling towards the basket or taking a shot.
     </div>
   </div>
 </div>
@@ -95,7 +95,7 @@ Let's take a look at what the Reference Image and Scanning Recording look like t
   <div>
     <h4 class="my-2">Reference image</h4>
     <img src="./building-img.jpg" alt="Building Reference Image" class="max-h-96 rounded-sm">
-    <div class="my-2">This is a photo of the <i>entire</i> building</div>
+    <div class="my-2">This is a photo of the <i>entire</i> building.</div>
   </div>
   <div>
     <h4 class="my-2">Scanning video</h4>
@@ -112,9 +112,9 @@ Let's take a look at what the Reference Image and Scanning Recording look like t
 
 Try to follow these best practices when recording a scanning video:
 
-- Make the recording while holding your glasses in your hand rather than wearing it on your head.
+- Make the recording while holding Neon in your hand rather than wearing it on your head.
 - Record the object of interest from all possible angles and from all distances a subject may view them. More diversity is better. Collecting sufficiently diverse viewpoints for a large object, like a building, may require you to move accordingly large distances.
-- Move the glasses slowly while recording to avoid motion blur.
+- Move Neon slowly while recording to avoid motion blur, but do not stop and stand still. Smooth, consistent motion is the goal.
 - Make sure to have good contrast and that your scene lighting during scanning is similar to that during mapping.
 
 What works and what doesn’t?
@@ -124,7 +124,7 @@ What works and what doesn’t?
 
 ::: tip
 **Ready to go?**<br>
-Why not try replicating the above examples? Or even try it with your own use cases! If you haven’t already, we recommend you check out the [Cloud Getting Started Guide](/pupil-cloud/), which covers the basics of working with enrichments.
+Why not try replicating the above examples? Or even try it with your own use cases! If you haven’t already, we recommend you check out the [Pupil Cloud Getting Started Guide](/pupil-cloud/), which covers the basics of working with enrichments.
 :::
 
 ## Validate the Mapping
@@ -141,10 +141,10 @@ To check if gaze has been mapped successfully, use the side-by-side view:
 2. Select the Reference Image Mapper Enrichment.
 3. Select the Scene / Reference Image View.
 
-Now when you play back the recording you can see where gaze is mapped to on your reference image for validation.
+Now when you play back the recording, you can see where gaze is mapped to on your reference image for validation.
 
 ::: tip
-If you find that any fixations or unmapped or mis-mapped, then make use of [the Mapping Correction tool](/pupil-cloud/enrichments/mapping-correction/)!
+If you find that any fixations are unmapped or mis-mapped, then make use of [the Mapping Correction tool](/pupil-cloud/enrichments/mapping-correction/)!
 :::
 
 ## Occlusions
@@ -156,7 +156,8 @@ Sometimes an object will occlude the feature/object of interest. The reference i
 If you need to remove the falsely mapped data points, there are a few workarounds.
 
 1. Use Events and Sections to trim out false positive sections.
-2. Manually remove the affected data points in the reference image mapper export, by finding the timestamp and deleting the row in the .csv export.
+2. Use the [Mapping Correction tool](/pupil-cloud/enrichments/mapping-correction/) to remove them.
+3. Manually remove the affected data points in the reference image mapper export, by finding the timestamp and deleting the row in the CSV export.
 
 ## Repetitions
 
@@ -174,15 +175,15 @@ Under the hood, the Reference Image Mapper uses a method called Structure from M
 This file contains all the mapped gaze data from all sections.
 
 | Field                                       | Description                                                                                                                                                                          |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|---------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **section id**                              | Unique identifier of the corresponding section.                                                                                                                                      |
 | **recording id**                            | Unique identifier of the recording this sample belongs to.                                                                                                                           |
 | **timestamp [ns]**                          | UTC timestamp in nanoseconds of the sample. Equal to the timestamp of the original gaze sample before mapping.                                                                       |
 | **gaze detected in reference image**        | Boolean indicating whether the gaze point was detected inside or outside of the reference image.                                                                                     |
-| **gaze position in reference image x [px]** | Float value representing the x-coordinate of the mapped gaze point in pixel coordinates. If the reference image was not detected in the scene at the given time this value is empty. |
+| **gaze position in reference image x [px]** | Float value representing the x-coordinate of the mapped gaze point in pixel coordinates. If the reference image was not detected in the scene at the given time, this value is empty. |
 | **gaze position in reference image y [px]** | Same as "gaze position in reference image x [px]" but for the y-coordinate.                                                                                                          |
 | **fixation id**                             | If this gaze sample belongs to a fixation event, this is the corresponding id of the fixation. Otherwise, this field is empty.                                                       |
-| **blink id**                                | If this gaze samples belongs to a blink event, this is the corresponding id of the blink. Otherwise this field is empty.                                                             |
+| **blink id**                                | If this gaze samples belongs to a blink event, this is the corresponding id of the blink. Otherwise, this field is empty.                                                             |
 
 ::: info
 This CSV file only contains data-points where the reference image has been localised in the scene. Looking for all the gaze points? Check [this file.](/data-collection/data-format/#gaze-csv)
@@ -193,7 +194,7 @@ This CSV file only contains data-points where the reference image has been local
 This file contains fixation events detected in the gaze data stream and mapped to the reference image.
 
 | Field                                    | Description                                                                                                                                                            |
-| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **section id**                           | Unique identifier of the corresponding section.                                                                                                                        |
 | **recording id**                         | Unique identifier of the recording this sample belongs to.                                                                                                             |
 | **fixation id**                          | Identifier of fixation within the section. The id corresponds to the fixation id of the raw unmapped data.                                                             |
@@ -214,4 +215,4 @@ The reference image that was used for defining the enrichment. The file is named
 
 ### AOI Metrics
 
-If AOIs are defined for the enrichment, the download would also contain the AOI metrics in `.csv` format, as reported in the [AOI Metrics](../../areas-of-interest/index.md#exporting-aoi-metrics).
+If AOIs are defined for the enrichment, the download will also contain the AOI metrics in CSV format, as reported in [AOI Metrics](../../areas-of-interest/index.md#exporting-aoi-metrics).
