@@ -9,8 +9,8 @@ Below you can find a list of issues we have observed in the past and recommendat
 
 ## My Enrichment Download Contains Only an ‘info.json’ File and Nothing Else!
 
-Did you use the **Safari browser** to make the download?
+Are you using the **Safari browser**?
 
 - Enrichment downloads come as ZIP files. By default, Safari will automatically extract ZIP files when the download is finished. However, it will only extract file types that are considered "safe". Surprisingly, CSV and MP4 files are not considered safe and Safari will by default only extract the remaining JSON files.
 
-  To fix this you can either use a different browser to make the download, or disable the **"Open 'safe' files after downloading"** setting in Safari.
+  To fix this you can either use a different browser or disable the **"Open 'safe' files after downloading"** setting in Safari.
