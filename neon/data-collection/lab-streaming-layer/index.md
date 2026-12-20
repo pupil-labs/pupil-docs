@@ -27,7 +27,7 @@ Where `[Device Name]` is the name of the device as configured in the Companion A
 
 ### **Gaze Data Outlet**
 
-The gaze and eye-state stream follows the recommendations of the [xdf Gaze Meta Data format](https://github.com/sccn/xdf/wiki/Gaze-Meta-Data). Two channels labeled `x` and `y` carry the gaze coordinate in scene-camera space. With eye-state estimation enabled, additional channels for each eye will be available with the following labels:
+The gaze and eye-state stream follows the recommendations of the [XDF Gaze Meta Data format](https://github.com/sccn/xdf/wiki/Gaze-Meta-Data). Two channels labeled `x` and `y` carry the gaze coordinate in scene-camera space. With eye-state estimation enabled, additional channels for each eye will be available with the following labels:
 
 - `PupilDiameter`: the diameter of the pupil in mm
 - `EyeballCenterX`: the x-position of the center of the eyeball from the scene camera
