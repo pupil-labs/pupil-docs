@@ -12,9 +12,9 @@ From mapping your gaze to real-world features of the environment, like surfaces,
 
 ## Enrichment Sections
 
-Before you continue, note that all enrichments are defined based on a **start** and **end [Event](/data-collection/events/)**. Those events are used to specify which sections of a recording an enrichment should be calculated on. The enrichment will be calculated on any recording in your project that contains the respective start and end events in the recording section between those two events.
+Before you continue, note that all enrichments are defined based on a **start** and **end [Event](/data-collection/events/)**. Those events are used to specify which sections of a recording an enrichment should be calculated on. The enrichment will be calculated on any recording in your project that contains the respective start and end events in the recording section between those two events. Every enrichment section has a unique ID, which is referenced in all enrichment exports.
 
-You can preview the results of most enrichments in the project editor by clicking on an enrichment section and playing the corresponding section of the recording. Every enrichment section has a unique ID, which is referenced in all enrichment exports.
+You can preview the results of Enrichments by clicking on an enrichment section in the timeline and playing the corresponding section of the recording. Please see the documentation of the relevant Enrichment for details about its timeline format.
 
 If a recording contains multiple instances of the start and end event, it will contribute multiple sections accordingly. You can use the auto-generated `recording.begin` and `recording.end` events to calculate enrichments on entire recordings.
 
