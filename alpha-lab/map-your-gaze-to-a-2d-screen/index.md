@@ -118,7 +118,7 @@ This function takes the video path and decodes every frame from the stream, read
 def merge_tables()
 ```
 
-Once the timestamps files have been read into Pandas Dataframes, we can match them using the function <a href="https://pandas.pydata.org/pandas-docs/version/0.25.0/reference/api/pandas.merge_asof.html"> pd.merge_asof()</a>. The function above (merge_tables) merges all the sources: screen, scene, reference image gaze coordinates, frames indexes, etc., in the proper order so that all of them match in the final video.
+Once the timestamps files have been read into Pandas Dataframes, we can match them using the function <a href="https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html"> pd.merge_asof()</a>. The function above (merge_tables) merges all the sources: screen, scene, reference image gaze coordinates, frames indexes, etc., in the proper order so that all of them match in the final video.
 
 ### Getting the Coordinates of the Screen and the Perspective Transformation
 
