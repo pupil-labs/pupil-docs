@@ -1,15 +1,15 @@
 # Workspaces
 
-Workspaces are large containers for your data and enable you to share data in Pupil Cloud with your collaborators. All data in Pupil Cloud is part of a workspace and the workspace owner can control access to it. A workspace can contain multiple projects. All recordings, wearers, templates, labels, and enrichments are isolated within a workspace and can not exist in another workspace at the same time.
+Workspaces are large containers for your data and enable you to share data in Pupil Cloud with your collaborators. All data in Pupil Cloud is part of a workspace and the workspace owner can control access to it. A workspace can contain multiple projects. All recordings, wearers, templates, labels, and enrichments are isolated within a workspace and cannot exist in another workspace at the same time.
 
 ### Access Control
 
 Only accounts that have been invited to become members of a workspace are granted access to the data in a workspace. For more fine-grained control of what each member is allowed to do, they can be assigned different roles:
 
-- **Viewer**: This role can view all data, but they are not allowed to edit anything. For example, a viewer can download data, playback recordings, and view heatmaps. A viewer can not delete any data, create projects, or start compute jobs.
+- **Viewer**: This role can view all data, but they are not allowed to edit anything. For example, a viewer can download data, playback recordings, and view heatmaps. A viewer cannot delete any data, create projects, or start compute jobs.
 - **Editor**: This role has full read and edit access to all data in the workspace, which includes the ability to create enrichments, start compute jobs and delete data.
 - **Admin**: Has all permissions of an editor and additionally can invite and remove workspace members and change workspace members' roles.
-- **Owner**: The owner of a workspace is the one who initially created the workspace. Owners have all permissions of an Admin. The owner of a workspace can not be changed.
+- **Owner**: The owner of a workspace is the one who initially created the workspace. Owners have all permissions of an Admin. The owner of a workspace cannot be changed.
 
 Public sharing of data with people outside of a workspace is **not** currently possible.
 
